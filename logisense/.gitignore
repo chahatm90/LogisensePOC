@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/.env
+backend/data/
+# Node
+node_modules/
+dist/
+frontend/.env
+# Azure deploy outputs (frontend/.env.production is committed on purpose: it only holds the public API URL)
+deploy/backend.zip
+deploy/azure-outputs.ps1

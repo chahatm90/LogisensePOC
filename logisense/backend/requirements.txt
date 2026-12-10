@@ -1,0 +1,18 @@
+# Core - enough to run LogiSense fully locally (AI_MODE=mock)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+python-dotenv>=1.0
+python-multipart>=0.0.9
+pypdf>=4.0
+requests>=2.31
+
+# Azure (used when AI_MODE=azure / STORAGE_MODE=azure / AZURE_SQL_SERVER is set).
+# Kept in the same file because App Service installs only requirements.txt.
+gunicorn>=22.0
+openai>=1.107
+azure-identity>=1.17
+azure-ai-textanalytics>=5.3
+azure-cognitiveservices-speech>=1.40
+azure-storage-blob>=12.20
+pyodbc>=5.1

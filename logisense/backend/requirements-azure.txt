@@ -1,0 +1,2 @@
+# All Azure packages now live in requirements.txt (App Service only installs that file).
+-r requirements.txt

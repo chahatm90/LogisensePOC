@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 598 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 60 760 Tm (EuroCold Logistics - Freight Invoice \(SYNTHETIC\)) Tj
+1 0 0 1 60 738 Tm (Invoice No: INV-77821) Tj
+1 0 0 1 60 716 Tm (Shipment: SHP-1042) Tj
+1 0 0 1 60 694 Tm (Carrier: EuroCold Logistics) Tj
+1 0 0 1 60 672 Tm (Route: Frankfurt -> Milan) Tj
+1 0 0 1 60 650 Tm (Product: Oncology vials \(synthetic\)) Tj
+1 0 0 1 60 628 Tm (Required temperature: 2 - 8 C) Tj
+1 0 0 1 60 606 Tm (Pickup: 2026-11-17 18:00 UTC) Tj
+1 0 0 1 60 584 Tm (Delivery: 2026-11-18 08:00 UTC) Tj
+1 0 0 1 60 562 Tm (Reefer surcharge: 180.00 EUR) Tj
+1 0 0 1 60 540 Tm (Total Amount: 1,240.00 EUR) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000890 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+960
+%%EOF
